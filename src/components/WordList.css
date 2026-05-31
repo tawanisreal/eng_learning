@@ -1,0 +1,316 @@
+/* WordList database browser CSS styling */
+
+.wordlist-layout {
+  animation: fadeIn 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-bottom: 3rem;
+}
+
+.search-filter-panel {
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.search-box {
+  position: relative;
+  flex-grow: 1;
+  max-width: 500px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+}
+
+.search-box input {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-glass);
+  padding: 0.75rem 1rem 0.75rem 2.5rem;
+  border-radius: 12px;
+  outline: none;
+  font-size: 0.95rem;
+  transition: var(--transition-smooth);
+}
+
+.search-box input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 12px var(--color-primary-glow);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.filters-row-list {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.filter-group-list {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filter-group-list label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.filter-group-list select {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-glass);
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  outline: none;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.filter-group-list select:focus {
+  border-color: var(--color-primary);
+}
+
+/* Pagination Control bar */
+.list-controls-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--text-secondary);
+}
+
+.word-count-info {
+  font-size: 0.9rem;
+}
+
+.pagination-buttons {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pag-btn {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-glass);
+  color: var(--text-secondary);
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: var(--transition-smooth);
+}
+
+.pag-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-primary);
+}
+
+.pag-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.pag-indicator {
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0 0.5rem;
+}
+
+/* Table Design */
+.table-responsive {
+  overflow-x: auto;
+  border-radius: 16px;
+  border: 1px solid var(--border-glass);
+}
+
+.words-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.words-table th {
+  background: rgba(255, 255, 255, 0.02);
+  padding: 1rem 1.25rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border-glass);
+}
+
+.words-table td {
+  padding: 0.85rem 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  vertical-align: middle;
+}
+
+.word-row:hover {
+  background: rgba(255, 255, 255, 0.015);
+}
+
+.td-vocab {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.td-pron {
+  font-family: var(--font-en);
+  color: var(--color-secondary);
+  font-size: 0.9rem;
+}
+
+.pos-badge-table {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 0.15rem 0.5rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.cefr-badge-table {
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 0.15rem 0.5rem;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+.td-meaning {
+  font-size: 0.95rem;
+}
+
+/* Box adjustment controls */
+.box-control-wrapper {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border-glass);
+  border-radius: 8px;
+  padding: 0.15rem;
+}
+
+.box-adj-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 800;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition-smooth);
+}
+
+.box-adj-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-primary);
+}
+
+.box-adj-btn:disabled {
+  opacity: 0.25;
+  cursor: not-allowed;
+}
+
+.box-number-display {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0 0.5rem;
+  min-width: 55px;
+  text-align: center;
+}
+
+.box-val-1 { color: #38bdf8; }
+.box-val-2 { color: #818cf8; }
+.box-val-3 { color: #a78bfa; }
+.box-val-4 { color: #c084fc; }
+.box-val-5 { color: #fb7185; }
+
+.td-center, .th-center {
+  text-align: center;
+}
+
+.speak-icon-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.speak-icon-btn:hover {
+  background: var(--color-primary-glow);
+  color: var(--color-primary);
+}
+
+/* Empty State search */
+.empty-search {
+  padding: 4rem 2rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.empty-filter-icon {
+  color: var(--text-muted);
+}
+
+.empty-search p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.list-controls-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+/* Responsiveness settings */
+@media (max-width: 768px) {
+  .search-filter-panel {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+  .search-box {
+    max-width: 100%;
+  }
+  .filters-row-list {
+    justify-content: space-between;
+  }
+  .words-table th:nth-child(2),
+  .words-table td:nth-child(2),
+  .words-table th:nth-child(3),
+  .words-table td:nth-child(3) {
+    display: none; /* Hide POS and IPA on small screens to fit meaning and boxes */
+  }
+}
